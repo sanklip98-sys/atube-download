@@ -5,15 +5,69 @@ obsługa klawiaturą i czytnikiem ekranu oraz opcjonalna audiodeskrypcja AI.
 
 ## Pobieranie
 
-[Pobierz instalator ATube 1.4.34 dla Windows](https://github.com/sanklip98-sys/atube-download/releases/download/v1.4.34/atube-Setup.exe)
+[Pobierz instalator ATube 1.4.40 dla Windows](https://github.com/sanklip98-sys/atube-download/releases/download/v1.4.40/atube-Setup.exe)
 
 [Najnowsze wydanie](https://github.com/sanklip98-sys/atube-download/releases/latest)
 
-Wersja: **1.4.34**. Instalator: `atube-Setup.exe`, 161223197 bajtów.
+Wersja: **1.4.40**. Instalator: `atube-Setup.exe`, 178811159 bajtów.
 
 SHA-256 instalatora:
 
-`54F225A2D76BD535198B93FD0E2A4DEEB4F01386D7018970CE742BF8B5D7D385`
+`61650A41691D20132B84A321641956CD91EFE5B3349D7760FC3F510F76FCC6DE`
+
+## Zmiany w 1.4.40
+
+- ATube automatycznie próbuje wznowić film, gdy VLC niespodziewanie zgłosi
+  zakończenie albo błąd daleko przed prawdziwym końcem materiału. Program
+  pobiera świeży adres strumienia, tworzy nową instancję odtwarzacza i wraca
+  do zapamiętanego czasu.
+- Naprawa nie uruchamia się przy prawdziwym końcu filmu, pauzie, ręcznym
+  zatrzymaniu ani zmianie filmu. Liczba prób jest ograniczona, aby nie
+  powstała pętla.
+- Nowy odtwarzacz zachowuje głośność filmu, tempo, urządzenie, tryb kanałów,
+  napisy i stan audiodeskrypcji. Sukces lub wyczerpanie prób jest oznajmiane
+  przez wspólny kanał komunikatów dostępności.
+- Dedykowany test odzyskiwania przeszedł 102/102 kontrole, pełny zwykły zestaw
+  36/36, a obfuskowany 11/11. Sprawdzono czystą instalację przenośną,
+  aktualizację z dokładnej 1.4.39, podpis manifestu i zawartość pakietu.
+  Próba na filmie wywołującym naturalne przedwczesne zakończenie pozostaje
+  do wykonania podczas zwykłego używania programu.
+
+## Zmiany w 1.4.39
+
+- Zmiana prędkości nie używa już starego filtra VLC `scaletempo`, który
+  powodował szorstkie, podwojone brzmienie. Zastąpił go filtr `atempo` z
+  FFmpeg 9.0.1, zachowujący naturalną wysokość głosu.
+- Dotychczasowy zakres od `0,5×` do `2,0×` i sposób sterowania pozostają bez
+  zmian. Użytkowniczka odsłuchała zainstalowaną wersję na prawdziwym filmie
+  i potwierdziła czysty głos przy `0,9×` oraz `1,1×`.
+- Pakiet zawiera wymagane informacje licencyjne LGPL, źródła użytej wersji
+  FFmpeg i źródła adaptera. Numer 1.4.38 był wyłącznie lokalnym kandydatem
+  diagnostycznym i nie został wydany.
+
+## Zmiany w 1.4.37
+
+- Automatyczna i ręczna audiodeskrypcja pobiera klatkę bezpośrednio z
+  osadzonego odtwarzacza, dlatego nie otwiera już dodatkowego okna VLC.
+- Awaryjny proces przygotowujący klatkę działa bez dźwięku i kieruje obraz do
+  ukrytego obszaru ATube. Użytkowniczka potwierdziła poprawkę na filmie z
+  automatyczną audiodeskrypcją.
+
+## Zmiany w 1.4.36
+
+- `Ctrl + strzałka lewo/prawo` zatwierdza skok po puszczeniu strzałki, nawet
+  gdy `Ctrl` pozostaje wciśnięty. Usuwa to dodatkowe około 700 ms oczekiwania
+  przed wznowieniem po przewinięciu.
+- Przytrzymanie strzałki nadal sumuje powtórzenia do jednego skoku VLC, a
+  zabezpieczenie czasowe pozostaje na wypadek utraty stanu klawisza.
+
+## Zmiany w 1.4.35
+
+- `Ctrl + Shift + H` otwiera niemodalne **Centrum komunikatów** z historią do
+  200 informacji i błędów z bieżącej sesji. Strzałki czytają listę,
+  `Ctrl + C` kopiuje wybrany wpis, a `Escape` zamyka okno.
+- Nowe komunikaty korzystają ze wspólnego kanału alertów dostępności. Historia
+  napisów pozostaje osobna, aby nie wypierać ważniejszych informacji.
 
 ## Zmiany w 1.4.34
 
