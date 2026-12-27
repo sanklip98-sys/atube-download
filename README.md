@@ -5,15 +5,57 @@ obsługa klawiaturą i czytnikiem ekranu oraz opcjonalna audiodeskrypcja AI.
 
 ## Pobieranie
 
-[Pobierz instalator ATube 1.4.40 dla Windows](https://github.com/sanklip98-sys/atube-download/releases/download/v1.4.40/atube-Setup.exe)
+[Pobierz instalator ATube 1.4.44 dla Windows](https://github.com/sanklip98-sys/atube-download/releases/download/v1.4.44/atube-Setup.exe)
 
 [Najnowsze wydanie](https://github.com/sanklip98-sys/atube-download/releases/latest)
 
-Wersja: **1.4.40**. Instalator: `atube-Setup.exe`, 178811159 bajtów.
+Wersja: **1.4.44**. Instalator: `atube-Setup.exe`, 176168252 bajty.
 
 SHA-256 instalatora:
 
-`61650A41691D20132B84A321641956CD91EFE5B3349D7760FC3F510F76FCC6DE`
+`4313F18FB14344EDFC771388A27FD48E1B1FA068B99003ABA469C021BF1E541B`
+
+## Zmiany w 1.4.44
+
+- Program rozróżnia kontrolę antybotową YouTube od prawdziwego wymagania
+  zalogowania lub potwierdzenia wieku. Po przejściowym błędzie antybotowym
+  ponawia operację bez cookies, zamiast błędnie zgłaszać blokadę wieku.
+- W `F4 → Google` można zaimportować tekstowy plik cookies w formacie Netscape.
+  Dane są walidowane i zapisywane dla bieżącego konta Windows w zaszyfrowanym
+  magazynie DPAPI. Po imporcie przeglądarka nie jest potrzebna do obsługi
+  filmów wymagających zalogowanej sesji.
+- Odtwarzanie, pobieranie, napisy i klatki audiodeskrypcji korzystają z tego
+  samego bezpiecznego mechanizmu ponowień. Wykryte Node.js lub Deno jest
+  przekazywane również podczas używania cookies.
+- Rzeczywista próba potwierdziła rozwiązanie filmu z ograniczeniem wieku bez
+  otwierania przeglądarki i bez odtwarzania materiału. Wartości cookies nie są
+  zapisywane w logach ani dołączane do instalatora.
+
+## Zmiany w 1.4.43
+
+- NVDA może czytać bieżące napisy bez osobnego dodatku. ATube korzysta ze
+  standardowych zdarzeń dostępności Windows, więc nie wymaga biblioteki ani
+  wtyczki specyficznej dla jednego czytnika ekranu.
+- Menu odtwarzania zawiera polecenia **Eksportuj napisy do TXT** oraz
+  **Eksportuj napisy do DOCX**. Pliki trafiają do podfolderu `napisy export`
+  w katalogu pobierania, a istniejące pliki nie są nadpisywane.
+- Aktualizator przeszedł na podpisany kanał `latest-v2.json` i nowy klucz
+  RSA-3072. Historyczny `latest.json` pozostaje bez zmian dla starszych
+  klientów, których nie można bezpiecznie przełączyć bez dawnego klucza.
+
+## Zmiany w 1.4.41
+
+- Po poprawnym zakończeniu zwykłej instalacji lub aktualizacji ATube uruchamia
+  nową wersję dopiero po zamknięciu komunikatu końcowego. Tryby cichy,
+  przenośny i `--no-launch` nadal nie uruchamiają programu.
+- Wersja 1.4.42 była nieopublikowanym buildem roboczym i została zastąpiona
+  przez 1.4.43 oraz 1.4.44.
+
+Finalny instalator przeszedł 36/36 zwykłych zestawów testów, 11/11 po
+obfuskacji i 11/11 na dokładnym EXE z pakietu. Zestaw bezpieczeństwa wykonał
+102 kontrole. Sprawdzono podpis manifestu, czystą instalację przenośną,
+zawartość pakietu, rzeczywiste pobranie MP4 bez odtwarzania oraz zgodność
+zainstalowanego EXE z buildem.
 
 ## Zmiany w 1.4.40
 
@@ -158,10 +200,10 @@ nowych płatnych żądań AI ani pełnego odsłuchu tej wersji z NVDA/JAWS.
 
 ## Zasady publikacji
 
-Repozytorium zawiera tylko `README.md` i `latest.json`. Do wydania dołączany
-jest instalator. Kod źródłowy, testy, skrypty budowania i dane użytkownika
-pozostają poza tym repozytorium. Instalator zawiera potrzebne biblioteki,
-zasoby, licencje i dokumentację.
+Repozytorium zawiera tylko `README.md`, historyczny `latest.json` i bieżący,
+podpisany `latest-v2.json`. Do wydania dołączany jest instalator. Kod źródłowy,
+testy, skrypty budowania i dane użytkownika pozostają poza tym repozytorium.
+Instalator zawiera potrzebne biblioteki, zasoby, licencje i dokumentację.
 
 Archiwa „Source code” tworzone automatycznie przez GitHub zawierają wyłącznie
 publiczne pliki informacyjne i manifest. Pliki wykonywalne nadal mogą być
