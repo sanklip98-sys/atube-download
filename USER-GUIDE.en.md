@@ -1,0 +1,81 @@
+# ATube 1.4.44 — user guide
+
+[Download and checksum](README.md#pobieranie) ·
+[Polski przewodnik](PRZEWODNIK.md)
+
+## Requirements and installation
+
+ATube runs on Windows 10 and 11 and needs an internet connection. VLC is
+included. Downloading YouTube video or audio also requires Node.js or Deno.
+Chrome or Edge is needed to connect an account in the playlist manager.
+
+Download `atube-Setup.exe` from [release 1.4.44](https://github.com/sanklip98-sys/atube-download/releases/tag/v1.4.44)
+and run it. The installer is intended to add desktop and Start Menu shortcuts.
+The default program location in this release is `%LOCALAPPDATA%\atube`.
+Windows may warn about an unknown publisher because the installer has no
+Authenticode signature. The SHA-256 checksum is in the [README](README.md#pobieranie).
+
+The public release contains only an installer. There is no separate portable
+package or uninstaller. The installer's internal `--portable` switch is used
+for isolated installation tests; the app still stores data in the Windows
+user profile.
+
+## Getting started and keyboard controls
+
+1. Enter a title or subject in the **Szukaj** (Search) field. Searching starts
+   when you leave the field.
+2. Press `Tab` to reach the filter, sorting control and results list.
+3. Use Up/Down in the list and press `Enter` to play the selected video.
+4. `Space` pauses or resumes. Left/Right changes video volume; `Ctrl +
+   Left/Right` seeks backward or forward.
+
+| Key | Action |
+| --- | --- |
+| `F1` | In-app help with the full shortcut list |
+| `F4` | Settings |
+| `Left Alt` | Application menu |
+| `Ctrl + P` | Download manager |
+| `Ctrl + Shift + D` | Download dialog for the current video |
+| `Ctrl + Shift + M` | The same dialog with MP3 selected |
+| `Ctrl + Alt + D` | MP4 dialog with audio description selected |
+| `Ctrl + Shift + W` | Subtitle history |
+| `Ctrl + D` | Describe the current scene after configuring AI |
+| `Ctrl + Shift + H` | Message history for this session |
+| `Ctrl + 7` | Toggle the privacy screen |
+
+Custom shortcuts, display contrast, scaling and switch access can be
+configured in `F4` settings. The current interface labels remain mostly Polish.
+
+## Downloads and subtitles
+
+`Ctrl + Shift + D` opens the MP4/MP3 choice for the selected or playing video.
+`Ctrl + P` opens a download manager where you can paste individual YouTube
+video URLs, one per line, and queue them. A single queue task does not download
+an entire playlist. The default destination is `Documents\atube pobrane`;
+change it under `F4 → Pobieranie` (Downloads).
+
+Enable spoken current subtitles in `F4 → Napisy` (Subtitles). `Ctrl + Shift + W`
+opens their history. The application menu under Left Alt offers full subtitle
+export to TXT or DOCX. Files go into `napisy export` under the download folder.
+
+## AI audio description and privacy
+
+In `F4 → Audiodeskrypcja` (Audio description), enable text descriptions,
+choose a provider and configure your own API key. `Ctrl + D` describes the
+current scene. Automatic descriptions require a separate setting. Downloading
+an MP4 with audio description also creates SRT and TXT files. ATube shows an
+estimate of API requests before this operation; your provider may charge for
+them. The selected provider receives video frames needed for descriptions.
+
+Settings, logs and other app data are stored under `%LOCALAPPDATA%\atube`.
+Under `F4 → Google` you can import a Netscape-format text cookies file. ATube
+stores an encrypted copy tied to your Windows account. Your original export
+stays where you saved it. Do not attach cookies to a bug report.
+
+## Help and feedback
+
+Press `F1` for in-app help. To report an installation or app problem,
+[open a GitHub issue](https://github.com/sanklip98-sys/atube-download/issues).
+Include your Windows and ATube versions, steps to reproduce and the exact
+error message. Do not include cookies or API keys. English translation of the
+interface and remaining documentation is still incomplete.

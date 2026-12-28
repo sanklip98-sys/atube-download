@@ -1,0 +1,82 @@
+# ATube 1.4.44 — przewodnik użytkownika
+
+[Pobierz instalator i sprawdź jego sumę](README.md#pobieranie) ·
+[English user guide](USER-GUIDE.en.md)
+
+## Wymagania i instalacja
+
+ATube działa w Windows 10 i 11 oraz wymaga internetu. Instalator zawiera VLC.
+Do pobierania filmów i dźwięku z YouTube potrzebny jest również Node.js albo
+Deno. Chrome lub Edge jest potrzebny do połączenia konta w menedżerze playlist.
+
+Pobierz `atube-Setup.exe` z [wydania 1.4.44](https://github.com/sanklip98-sys/atube-download/releases/tag/v1.4.44)
+i uruchom go. Instalator powinien utworzyć skróty na pulpicie i w menu Start.
+Domyślna lokalizacja programu w tym wydaniu to `%LOCALAPPDATA%\atube`.
+Instalator może pokazać ostrzeżenie Windows o nieznanym wydawcy, ponieważ nie
+ma podpisu Authenticode. Suma SHA-256 jest podana w [README](README.md#pobieranie).
+
+Publiczne wydanie ma tylko instalator. Nie ma osobnej paczki portable ani
+deinstalatora. Wewnętrzny przełącznik instalatora `--portable` służy do prób
+w odizolowanym folderze; aplikacja nadal zapisuje dane w profilu Windows.
+
+## Pierwsze kroki i klawiatura
+
+1. Wpisz tytuł lub temat w polu **Szukaj**. Po wyjściu z pola program rozpocznie
+   wyszukiwanie.
+2. Naciskaj `Tab`, aby przejść przez filtr, sortowanie i listę wyników.
+3. Na liście użyj strzałek góra/dół, a `Enter` uruchomi wybrany film.
+4. `Spacja` wstrzymuje i wznawia odtwarzanie. Strzałki lewo/prawo zmieniają
+   głośność filmu, a `Ctrl + strzałka lewo/prawo` przewija film.
+
+| Klawisz | Działanie |
+| --- | --- |
+| `F1` | Pomoc z pełną listą skrótów |
+| `F4` | Ustawienia |
+| `Lewy Alt` | Menu programu |
+| `Ctrl + P` | Menedżer pobierania |
+| `Ctrl + Shift + D` | Okno pobierania bieżącego filmu |
+| `Ctrl + Shift + M` | To samo okno z wybranym MP3 |
+| `Ctrl + Alt + D` | Pobieranie MP4 z zaznaczoną audiodeskrypcją |
+| `Ctrl + Shift + W` | Okno historii napisów |
+| `Ctrl + D` | Ręczny opis bieżącej sceny, po konfiguracji AI |
+| `Ctrl + Shift + H` | Centrum komunikatów bieżącej sesji |
+| `Ctrl + 7` | Włączenie lub wyłączenie ekranu prywatnego |
+
+Własne skróty można włączyć w `F4 → Skróty klawiaturowe`. Program ma również
+ustawienia kontrastu, powiększenia i sterowania przełącznikami.
+
+## Pobieranie i napisy
+
+`Ctrl + Shift + D` otwiera okno wyboru MP4 lub MP3 dla zaznaczonego albo
+odtwarzanego filmu. `Ctrl + P` otwiera menedżer, do którego można wkleić
+adresy pojedynczych filmów, po jednym w wierszu, i dodać je do kolejki.
+Nie jest to pobieranie całej playlisty jednym zadaniem. Domyślny folder
+wynikowy to `Dokumenty\atube pobrane`; zmienisz go w `F4 → Pobieranie`.
+
+W `F4 → Napisy` można włączyć odczytywanie bieżących napisów przez czytnik
+ekranu. `Ctrl + Shift + W` otwiera ich historię. Menu pod lewym Altem zawiera
+eksport pełnych napisów do TXT i DOCX. Pliki trafiają do podfolderu
+`napisy export` w folderze pobierania.
+
+## Audiodeskrypcja AI i prywatność
+
+W `F4 → Audiodeskrypcja` włącz opis tekstowy, wybierz dostawcę i skonfiguruj
+własny klucz API. `Ctrl + D` opisuje bieżącą scenę. Automatyczne opisy podczas
+odtwarzania wymagają osobnego włączenia. Pobieranie MP4 z audiodeskrypcją
+tworzy także pliki SRT i TXT. Przed taką operacją program pokazuje szacowaną
+liczbę zapytań; usługa AI może naliczyć opłaty. Wybrany dostawca otrzymuje
+klatki obrazu potrzebne do przygotowania opisu.
+
+Ustawienia, logi i inne dane programu są przechowywane w
+`%LOCALAPPDATA%\atube`. W `F4 → Google` można zaimportować tekstowy plik
+cookies w formacie Netscape; ATube zapisuje zaszyfrowaną kopię dla bieżącego
+konta Windows. Oryginalny plik eksportu pozostaje w miejscu wskazanym przez
+użytkownika. Nie udostępniaj go w zgłoszeniach błędów.
+
+## Pomoc i zgłoszenia
+
+`F1` pokazuje pomoc w programie. Jeśli instalacja lub funkcja nie działa,
+[otwórz zgłoszenie na GitHubie](https://github.com/sanklip98-sys/atube-download/issues).
+Podaj wersję Windows i ATube, opis kroków oraz dokładny tekst błędu. Nie
+dołączaj cookies ani kluczy API. Interfejs i część dokumentacji są po polsku;
+angielskie tłumaczenie nie jest jeszcze kompletne.

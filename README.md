@@ -1,7 +1,22 @@
-# atube
+# ATube dla Windows
 
 ATube dla Windows — wyszukiwanie, odtwarzanie i pobieranie filmów YouTube,
 obsługa klawiaturą i czytnikiem ekranu oraz opcjonalna audiodeskrypcja AI.
+
+## Co można zrobić
+
+- Wyszukiwać i odtwarzać filmy YouTube oraz poruszać się po programie klawiaturą.
+- Pobierać pojedyncze filmy jako MP4 lub dźwięk jako MP3. Menedżer pobierania
+  obsługuje kolejkę adresów pojedynczych filmów.
+- Czytać bieżące napisy czytnikiem ekranu i eksportować je do TXT lub DOCX.
+- Włączyć ręczne lub automatyczne opisy scen przez wybraną usługę AI.
+  Ta funkcja wymaga własnej konfiguracji API i może generować koszty.
+- Zarządzać playlistami i subskrypcjami oraz dostosować skróty klawiaturowe,
+  wygląd i sterowanie przełącznikami.
+
+[Szczegółowy przewodnik po polsku](PRZEWODNIK.md) ·
+[User guide in English](USER-GUIDE.en.md) ·
+[Zgłoś problem lub zaproponuj zmianę](https://github.com/sanklip98-sys/atube-download/issues)
 
 ## Pobieranie
 
@@ -10,6 +25,11 @@ obsługa klawiaturą i czytnikiem ekranu oraz opcjonalna audiodeskrypcja AI.
 [Najnowsze wydanie](https://github.com/sanklip98-sys/atube-download/releases/latest)
 
 Wersja: **1.4.44**. Instalator: `atube-Setup.exe`, 176168252 bajty.
+
+To wydanie zawiera jeden instalator. Nie ma osobnej wersji portable ani
+deinstalatora. Program i instalator nie mają podpisu wydawcy Authenticode;
+Windows może wyświetlić ostrzeżenie o nieznanym wydawcy. Kod źródłowy jest
+przechowywany w prywatnym repozytorium.
 
 SHA-256 instalatora:
 
@@ -46,14 +66,15 @@ SHA-256 instalatora:
 ## Zmiany w 1.4.41
 
 - Po poprawnym zakończeniu zwykłej instalacji lub aktualizacji ATube uruchamia
-  nową wersję dopiero po zamknięciu komunikatu końcowego. Tryby cichy,
-  przenośny i `--no-launch` nadal nie uruchamiają programu.
+  nową wersję dopiero po zamknięciu komunikatu końcowego. Tryb cichy,
+  wewnętrzny tryb testowy instalatora `--portable` i `--no-launch` nie
+  uruchamiają programu.
 - Wersja 1.4.42 była nieopublikowanym buildem roboczym i została zastąpiona
   przez 1.4.43 oraz 1.4.44.
 
 Finalny instalator przeszedł 36/36 zwykłych zestawów testów, 11/11 po
 obfuskacji i 11/11 na dokładnym EXE z pakietu. Zestaw bezpieczeństwa wykonał
-102 kontrole. Sprawdzono podpis manifestu, czystą instalację przenośną,
+102 kontrole. Sprawdzono podpis manifestu, instalację w odizolowanym folderze,
 zawartość pakietu, rzeczywiste pobranie MP4 bez odtwarzania oraz zgodność
 zainstalowanego EXE z buildem.
 
@@ -70,7 +91,7 @@ zainstalowanego EXE z buildem.
   napisy i stan audiodeskrypcji. Sukces lub wyczerpanie prób jest oznajmiane
   przez wspólny kanał komunikatów dostępności.
 - Dedykowany test odzyskiwania przeszedł 102/102 kontrole, pełny zwykły zestaw
-  36/36, a obfuskowany 11/11. Sprawdzono czystą instalację przenośną,
+  36/36, a obfuskowany 11/11. Sprawdzono instalację w odizolowanym folderze,
   aktualizację z dokładnej 1.4.39, podpis manifestu i zawartość pakietu.
   Próba na filmie wywołującym naturalne przedwczesne zakończenie pozostaje
   do wykonania podczas zwykłego używania programu.
@@ -127,7 +148,7 @@ zainstalowanego EXE z buildem.
 - Zwykły zestaw testów 34/34, po obfuskacji 10/10 (wzmocnienie 52 kontroli
   zwykłe i 36 po obfuskacji), testy Python 19 + 2 + 8 + 3, backend zgłoszeń
   i most dyskusji przeszły; `npm audit` zgłosił 0 podatności. Instalacja
-  przenośna instalatora potwierdziła zgodność pliku aplikacji z wydaniem.
+  w odizolowanym folderze potwierdziła zgodność pliku aplikacji z wydaniem.
 
 ## Zmiany w 1.4.33
 
@@ -161,7 +182,7 @@ zainstalowanego EXE z buildem.
 - Dodano własne skróty klawiaturowe i opcjonalny układ jednej ręki,
   numerowanie 89 opcji w 15 zakładkach, kontrast, powiększenie i dodatkowe
   poprawki fokusu oraz komunikatów czytnika ekranu.
-- Instalator przeszedł czystą instalację przenośną i aktualizację z 1.4.28.
+- Instalator przeszedł instalację w odizolowanym folderze i aktualizację z 1.4.28.
   Testy fizycznych przełączników, rzeczywistego własnego serwera AI i odsłuch
   tej wersji z NVDA pozostają do wykonania przez użytkownika.
 
