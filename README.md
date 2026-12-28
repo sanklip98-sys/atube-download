@@ -1,7 +1,15 @@
 # ATube dla Windows
 
-ATube dla Windows — wyszukiwanie, odtwarzanie i pobieranie filmów YouTube,
-obsługa klawiaturą i czytnikiem ekranu oraz opcjonalna audiodeskrypcja AI.
+**ATube** to aplikacja dla Windows tworzona przede wszystkim z myślą o osobach
+niewidomych. Jej główną funkcją jest audiodeskrypcja filmów YouTube: wybrana
+usługa AI przygotowuje krótkie opisy obrazu, które czytnik ekranu odczytuje
+na żądanie lub automatycznie podczas odtwarzania. Opisy można też zapisać
+jako pliki SRT i TXT obok pobranego filmu.
+
+ATube pozwala również wyszukiwać i odtwarzać filmy, pobierać MP4 i MP3 oraz
+czytać i eksportować napisy. Program obsługuje się klawiaturą i czytnikiem
+ekranu. Audiodeskrypcja wymaga skonfigurowania własnej usługi AI i może
+wiązać się z opłatami.
 
 ## Co można zrobić
 
