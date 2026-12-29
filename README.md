@@ -28,20 +28,43 @@ wiązać się z opłatami.
 
 ## Pobieranie
 
-[Pobierz instalator ATube 1.4.44 dla Windows](https://github.com/sanklip98-sys/atube-download/releases/download/v1.4.44/atube-Setup.exe)
+[Pobierz instalator ATube 1.4.52 dla Windows](https://github.com/sanklip98-sys/atube-download/releases/download/v1.4.52/atube-Setup.exe)
 
 [Najnowsze wydanie](https://github.com/sanklip98-sys/atube-download/releases/latest)
 
-Wersja: **1.4.44**. Instalator: `atube-Setup.exe`, 176168252 bajty.
+Wersja: **1.4.52**. Instalator: `atube-Setup.exe`, 216417690 bajtów.
 
-To wydanie zawiera jeden instalator. Nie ma osobnej wersji portable ani
-deinstalatora. Program i instalator nie mają podpisu wydawcy Authenticode;
+To wydanie zawiera jeden instalator z deinstalatorem. Instalacja domyślnie
+korzysta z Program Files i wymaga potwierdzenia UAC. Skróty pulpitu i menu
+Start wybiera się w instalatorze; folder Start zawiera ATube, Listę zmian
+i Odinstaluj. Program i instalator nie mają podpisu wydawcy Authenticode;
 Windows może wyświetlić ostrzeżenie o nieznanym wydawcy. Kod źródłowy jest
 przechowywany w prywatnym repozytorium.
 
 SHA-256 instalatora:
 
-`4313F18FB14344EDFC771388A27FD48E1B1FA068B99003ABA469C021BF1E541B`
+`621D36DC6F646468BBD3A7FC883DBA5AFA0BB8ACDBA7BE1F20D7A58288CD8460`
+
+## Zmiany w 1.4.52 i od poprzedniego wydania publicznego
+
+- Naprawiono błąd odtwarzania wynikający z próby zapisu plików tymczasowych
+  yt-dlp w chronionym katalogu Program Files. Każde wywołanie ma własny
+  zapisywalny katalog roboczy. Użytkowniczka potwierdziła odtworzenie filmu.
+- Instalator zawiera yt-dlp 2026.12.12 i własny Node.js; nie trzeba ich
+  instalować oddzielnie.
+- Dodano deinstalator i Listę zmian dostępną z menu Start oraz wybór skrótów
+  podczas instalacji. Dane użytkownika pozostają w jego profilu Windows.
+- Poprawiono listę wyjść audio, w tym wykrywanie aktywnych urządzeń wirtualnych.
+- Głośność i prędkość są w `F4 → Odtwarzanie`. Dodatkowe skróty tempa:
+  `[` wolniej, `]` szybciej, `=` normalne tempo.
+- Usunięto puste kroki nawigacji z menu kontekstowego filmu.
+- Skrócono i dostrojono dźwięki pisania oraz poprawiono reakcję na szybkie wpisywanie.
+- Poprawiono ponawianie z ustawioną sesją Google przy braku formatu i pamięć
+  podręczną odtwarzania. Zewnętrzna kontrola YouTube może nadal wymagać ważnej sesji.
+
+Poprzednie wydanie publiczne miało numer 1.4.44. Wersje pośrednie testowano
+prywatnie; aktualizacja przechodzi bezpośrednio do 1.4.52. Numer 1.4.52
+oznacza ten sam instalator w wydaniu prywatnym i publicznym.
 
 ## Zmiany w 1.4.44
 
@@ -214,7 +237,7 @@ zainstalowanego EXE z buildem.
 ## Instalacja i dokumentacja
 
 Uruchom instalator, aby zainstalować program lub zaktualizować wcześniejszą
-wersję. Do działania yt-dlp potrzebny jest Node.js lub Deno. VLC jest dołączony.
+wersję. VLC, yt-dlp i własny Node.js są dołączone do instalatora.
 Instrukcję i pozostałe dokumenty Word znajdziesz po instalacji w folderze
 `Dokumentacja` obok programu. Pomoc klawiaturowa jest dostępna przez `F1`,
 a ustawienia przez `F4`.
@@ -223,14 +246,16 @@ Instalator i program nie mają jeszcze podpisu wydawcy Authenticode.
 Podpis manifestu aktualizacji jest odrębnym zabezpieczeniem. Windows może
 wyświetlić informację o nieznanym wydawcy.
 
-Przeszły testy automatyczne aplikacji, zabezpieczeń, instalacji, aktualizacji,
-fokusu oraz rzeczywistego pobrania MP4 z obrazem i dźwiękiem. Nie wykonywano
-nowych płatnych żądań AI ani pełnego odsłuchu tej wersji z NVDA/JAWS.
+W 1.4.52 przeszło m.in. 15 kontroli katalogu roboczego i 7 dodatkowych kontroli
+tego mechanizmu w gotowym zabezpieczonym EXE, 51 kontroli procesów oraz 102
+kontrole bezpieczeństwa EXE. Sprawdzono też ustawienia, skróty, urządzenia,
+menu i zgodność instalacji. Użytkowniczka potwierdziła odtwarzanie po poprawce.
+Pełnych testów widocznych okien nie ponawiano podczas jej pracy.
 
 ## Zasady publikacji
 
-Repozytorium zawiera tylko `README.md`, historyczny `latest.json` i bieżący,
-podpisany `latest-v2.json`. Do wydania dołączany jest instalator. Kod źródłowy,
+Repozytorium zawiera README, dwa przewodniki użytkownika, historyczny
+`latest.json` i bieżący, podpisany `latest-v2.json`. Do wydania dołączany jest instalator. Kod źródłowy,
 testy, skrypty budowania i dane użytkownika pozostają poza tym repozytorium.
 Instalator zawiera potrzebne biblioteki, zasoby, licencje i dokumentację.
 

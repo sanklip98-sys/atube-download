@@ -1,4 +1,4 @@
-# ATube 1.4.44 — user guide
+# ATube 1.4.52 — user guide
 
 [Download and checksum](README.md#pobieranie) ·
 [Polski przewodnik](PRZEWODNIK.md)
@@ -6,17 +6,19 @@
 ## Requirements and installation
 
 ATube runs on Windows 10 and 11 and needs an internet connection. VLC is
-included. Downloading YouTube video or audio also requires Node.js or Deno.
+included, along with yt-dlp and a dedicated Node.js runtime; no separate installation is required.
 Chrome or Edge is needed to connect an account in the playlist manager.
 
-Download `atube-Setup.exe` from [release 1.4.44](https://github.com/sanklip98-sys/atube-download/releases/tag/v1.4.44)
-and run it. The installer is intended to add desktop and Start Menu shortcuts.
-The default program location in this release is `%LOCALAPPDATA%\atube`.
+Download `atube-Setup.exe` from [release 1.4.52](https://github.com/sanklip98-sys/atube-download/releases/tag/v1.4.52)
+and run it. Choose desktop and Start Menu shortcuts during installation.
+The default location is `C:\Program Files\ATube`; approve the UAC prompt.
+The Start folder contains ATube, a read-only changelog, and Uninstall.
+User settings and data stay in `%LOCALAPPDATA%\atube`.
 Windows may warn about an unknown publisher because the installer has no
 Authenticode signature. The SHA-256 checksum is in the [README](README.md#pobieranie).
 
-The public release contains only an installer. There is no separate portable
-package or uninstaller. The installer's internal `--portable` switch is used
+The public release contains one installer with an uninstaller. There is no
+separate portable package. The installer's internal `--portable` switch is used
 for isolated installation tests; the app still stores data in the Windows
 user profile.
 
@@ -33,6 +35,7 @@ user profile.
 | --- | --- |
 | `F1` | In-app help with the full shortcut list |
 | `F4` | Settings |
+| `[` / `]` / `=` | Slower / faster / normal speed, outside text fields |
 | `Left Alt` | Application menu |
 | `Ctrl + P` | Download manager |
 | `Ctrl + Shift + D` | Download dialog for the current video |
@@ -45,6 +48,7 @@ user profile.
 
 Custom shortcuts, display contrast, scaling and switch access can be
 configured in `F4` settings. The current interface labels remain mostly Polish.
+Volume and playback speed settings are under `F4 → Odtwarzanie` (Playback).
 
 ## Downloads and subtitles
 

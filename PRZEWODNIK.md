@@ -1,4 +1,4 @@
-# ATube 1.4.44 — przewodnik użytkownika
+# ATube 1.4.52 — przewodnik użytkownika
 
 [Pobierz instalator i sprawdź jego sumę](README.md#pobieranie) ·
 [English user guide](USER-GUIDE.en.md)
@@ -6,17 +6,19 @@
 ## Wymagania i instalacja
 
 ATube działa w Windows 10 i 11 oraz wymaga internetu. Instalator zawiera VLC.
-Do pobierania filmów i dźwięku z YouTube potrzebny jest również Node.js albo
-Deno. Chrome lub Edge jest potrzebny do połączenia konta w menedżerze playlist.
+yt-dlp i własny Node.js są dołączone; nie trzeba ich instalować oddzielnie.
+Chrome lub Edge jest potrzebny do połączenia konta w menedżerze playlist.
 
-Pobierz `atube-Setup.exe` z [wydania 1.4.44](https://github.com/sanklip98-sys/atube-download/releases/tag/v1.4.44)
-i uruchom go. Instalator powinien utworzyć skróty na pulpicie i w menu Start.
-Domyślna lokalizacja programu w tym wydaniu to `%LOCALAPPDATA%\atube`.
+Pobierz `atube-Setup.exe` z [wydania 1.4.52](https://github.com/sanklip98-sys/atube-download/releases/tag/v1.4.52)
+i uruchom go. Wybierz skróty pulpitu i menu Start podczas instalacji.
+Domyślna lokalizacja programu to `C:\Program Files\ATube`; zatwierdź UAC.
+Folder Start zawiera ATube, Listę zmian tylko do odczytu i Odinstaluj.
+Dane i ustawienia pozostają w `%LOCALAPPDATA%\atube`.
 Instalator może pokazać ostrzeżenie Windows o nieznanym wydawcy, ponieważ nie
 ma podpisu Authenticode. Suma SHA-256 jest podana w [README](README.md#pobieranie).
 
-Publiczne wydanie ma tylko instalator. Nie ma osobnej paczki portable ani
-deinstalatora. Wewnętrzny przełącznik instalatora `--portable` służy do prób
+Publiczne wydanie ma jeden instalator z deinstalatorem. Nie ma osobnej paczki
+portable. Wewnętrzny przełącznik instalatora `--portable` służy do prób
 w odizolowanym folderze; aplikacja nadal zapisuje dane w profilu Windows.
 
 ## Pierwsze kroki i klawiatura
@@ -32,6 +34,7 @@ w odizolowanym folderze; aplikacja nadal zapisuje dane w profilu Windows.
 | --- | --- |
 | `F1` | Pomoc z pełną listą skrótów |
 | `F4` | Ustawienia |
+| `[` / `]` / `=` | Wolniej / szybciej / normalne tempo, poza polami tekstowymi |
 | `Lewy Alt` | Menu programu |
 | `Ctrl + P` | Menedżer pobierania |
 | `Ctrl + Shift + D` | Okno pobierania bieżącego filmu |
@@ -44,6 +47,7 @@ w odizolowanym folderze; aplikacja nadal zapisuje dane w profilu Windows.
 
 Własne skróty można włączyć w `F4 → Skróty klawiaturowe`. Program ma również
 ustawienia kontrastu, powiększenia i sterowania przełącznikami.
+Głośność i prędkość odtwarzania zmienisz w `F4 → Odtwarzanie`.
 
 ## Pobieranie i napisy
 
