@@ -32,6 +32,9 @@ wiązać się z opłatami.
 
 [Najnowsze wydanie](https://github.com/sanklip98-sys/atube-download/releases/latest)
 
+Starsze wydania i ich instalatory zostały wycofane. Dostępne jest wydanie
+1.4.56; poniższa historia zmian pozostaje do wglądu.
+
 Wersja: **1.4.56**. Instalator: `atube-Setup.exe`, 216034292 bajtów.
 
 To wydanie zawiera jeden instalator z deinstalatorem. Instalacja domyślnie
