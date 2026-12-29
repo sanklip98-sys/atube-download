@@ -1,7 +1,6 @@
-# ATube 1.4.52 — przewodnik użytkownika
+# ATube 1.4.56 — przewodnik użytkownika
 
-[Pobierz instalator i sprawdź jego sumę](README.md#pobieranie) ·
-[English user guide](USER-GUIDE.en.md)
+[Strona pobierania i instrukcje](https://github.com/sanklip98-sys/atube-download)
 
 ## Wymagania i instalacja
 
@@ -9,17 +8,17 @@ ATube działa w Windows 10 i 11 oraz wymaga internetu. Instalator zawiera VLC.
 yt-dlp i własny Node.js są dołączone; nie trzeba ich instalować oddzielnie.
 Chrome lub Edge jest potrzebny do połączenia konta w menedżerze playlist.
 
-Pobierz `atube-Setup.exe` z [wydania 1.4.52](https://github.com/sanklip98-sys/atube-download/releases/tag/v1.4.52)
+Pobierz `atube-Setup.exe` z [wydania 1.4.56](https://github.com/sanklip98-sys/atube-download/releases/tag/v1.4.56)
 i uruchom go. Wybierz skróty pulpitu i menu Start podczas instalacji.
 Domyślna lokalizacja programu to `C:\Program Files\ATube`; zatwierdź UAC.
 Folder Start zawiera ATube, Listę zmian tylko do odczytu i Odinstaluj.
 Dane i ustawienia pozostają w `%LOCALAPPDATA%\atube`.
 Instalator może pokazać ostrzeżenie Windows o nieznanym wydawcy, ponieważ nie
-ma podpisu Authenticode. Suma SHA-256 jest podana w [README](README.md#pobieranie).
+ma podpisu Authenticode. Suma SHA-256 jest podana na stronie pobierania.
 
-Publiczne wydanie ma jeden instalator z deinstalatorem. Nie ma osobnej paczki
-portable. Wewnętrzny przełącznik instalatora `--portable` służy do prób
-w odizolowanym folderze; aplikacja nadal zapisuje dane w profilu Windows.
+Dokumentację znajdziesz w folderze programu, w podfolderze Dokumentacja.
+Aktualizacja usuwa stare dołączone dokumenty techniczne i zachowuje własne
+pliki użytkownika. Listę zmian otworzysz z menu Start.
 
 ## Pierwsze kroki i klawiatura
 
@@ -48,6 +47,9 @@ w odizolowanym folderze; aplikacja nadal zapisuje dane w profilu Windows.
 Własne skróty można włączyć w `F4 → Skróty klawiaturowe`. Program ma również
 ustawienia kontrastu, powiększenia i sterowania przełącznikami.
 Głośność i prędkość odtwarzania zmienisz w `F4 → Odtwarzanie`.
+Wzmocnienie powyżej 100%, do 400%, zwiększa poziom odtwarzanego filmu;
+wysokie ustawienia mogą powodować zniekształcenia. Filtr wyników można
+zmieniać również podczas pobierania; program uzupełni ostatni wybór.
 
 ## Pobieranie i napisy
 
@@ -64,8 +66,12 @@ eksport pełnych napisów do TXT i DOCX. Pliki trafiają do podfolderu
 
 ## Audiodeskrypcja AI i prywatność
 
+Podczas instalacji można wybrać dostawcę audiodeskrypcji albo odłożyć
+konfigurację na później. Pierwsze uruchomienie pomaga wpisać klucz API;
+jeśli masz już zapisaną konfigurację, zostaje ona zachowana.
+
 W `F4 → Audiodeskrypcja` włącz opis tekstowy, wybierz dostawcę i wpisz
-wymagane przez niego dane. W wersji 1.4.52 dostępne są:
+wymagane przez niego dane. W wersji 1.4.56 dostępne są:
 
 - OpenAI
 - Google Gemini

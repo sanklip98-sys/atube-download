@@ -28,11 +28,11 @@ wiązać się z opłatami.
 
 ## Pobieranie
 
-[Pobierz instalator ATube 1.4.52 dla Windows](https://github.com/sanklip98-sys/atube-download/releases/download/v1.4.52/atube-Setup.exe)
+[Pobierz instalator ATube 1.4.56 dla Windows](https://github.com/sanklip98-sys/atube-download/releases/download/v1.4.56/atube-Setup.exe)
 
 [Najnowsze wydanie](https://github.com/sanklip98-sys/atube-download/releases/latest)
 
-Wersja: **1.4.52**. Instalator: `atube-Setup.exe`, 216417690 bajtów.
+Wersja: **1.4.56**. Instalator: `atube-Setup.exe`, 216034292 bajtów.
 
 To wydanie zawiera jeden instalator z deinstalatorem. Instalacja domyślnie
 korzysta z Program Files i wymaga potwierdzenia UAC. Skróty pulpitu i menu
@@ -43,7 +43,21 @@ przechowywany w prywatnym repozytorium.
 
 SHA-256 instalatora:
 
-`621D36DC6F646468BBD3A7FC883DBA5AFA0BB8ACDBA7BE1F20D7A58288CD8460`
+`2FBF9095AE59E3A93424BEDAE4FCE21DE8F3845E82B99D2C94A3BCDBBD2EBE43`
+
+## Zmiany w 1.4.56 i od poprzedniego wydania publicznego
+
+- Instalator zawiera wyłącznie podręcznik użytkownika, bez dokumentacji
+  wewnętrznej. Aktualizacja usuwa trzy stare dołączone dokumenty techniczne;
+  własne pliki i ustawienia pozostają zachowane.
+- Poprawiono zmianę filtra podczas pobierania i zachowanie filtra filmów
+  przy sortowaniu według daty.
+- W instalatorze można wybrać dostawcę audiodeskrypcji. Pierwsze uruchomienie
+  pomaga skonfigurować klucz API; istniejąca konfiguracja jest zachowywana.
+- Poprawiono wyświetlanie nazw urządzeń audio i ograniczono zawartość
+  diagnostyki yt-dlp w logach.
+
+Aktualizacja z publicznej wersji 1.4.52 prowadzi bezpośrednio do 1.4.56.
 
 ## Zmiany w 1.4.52 i od poprzedniego wydania publicznego
 

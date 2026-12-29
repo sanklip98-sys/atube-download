@@ -1,4 +1,11 @@
-# ATube 1.4.52 — user guide
+# ATube 1.4.56 — user guide
+
+This release includes a user manual in the installed Documentation folder
+and removes the three old bundled technical documents during an update.
+Personal documents and settings are preserved. You can choose an audio
+description provider during installation; the first-run dialog helps set
+up an API key, while existing configuration is kept. Changing result filters
+during loading and sorting videos by publication date have also been fixed.
 
 [Download and checksum](README.md#pobieranie) ·
 [Polski przewodnik](PRZEWODNIK.md)
@@ -22,7 +29,7 @@ ATube runs on Windows 10 and 11 and needs an internet connection. VLC is
 included, along with yt-dlp and a dedicated Node.js runtime; no separate installation is required.
 Chrome or Edge is needed to connect an account in the playlist manager.
 
-Download `atube-Setup.exe` from [release 1.4.52](https://github.com/sanklip98-sys/atube-download/releases/tag/v1.4.52)
+Download `atube-Setup.exe` from [release 1.4.56](https://github.com/sanklip98-sys/atube-download/releases/tag/v1.4.56)
 and run it. Choose desktop and Start Menu shortcuts during installation.
 The default location is `C:\Program Files\ATube`; approve the UAC prompt.
 The Start folder contains ATube, a read-only changelog, and Uninstall.
