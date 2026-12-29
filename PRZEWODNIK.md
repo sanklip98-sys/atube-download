@@ -64,12 +64,24 @@ eksport pełnych napisów do TXT i DOCX. Pliki trafiają do podfolderu
 
 ## Audiodeskrypcja AI i prywatność
 
-W `F4 → Audiodeskrypcja` włącz opis tekstowy, wybierz dostawcę i skonfiguruj
-własny klucz API. `Ctrl + D` opisuje bieżącą scenę. Automatyczne opisy podczas
-odtwarzania wymagają osobnego włączenia. Pobieranie MP4 z audiodeskrypcją
-tworzy także pliki SRT i TXT. Przed taką operacją program pokazuje szacowaną
-liczbę zapytań; usługa AI może naliczyć opłaty. Wybrany dostawca otrzymuje
-klatki obrazu potrzebne do przygotowania opisu.
+W `F4 → Audiodeskrypcja` włącz opis tekstowy, wybierz dostawcę i wpisz
+wymagane przez niego dane. W wersji 1.4.52 dostępne są:
+
+- OpenAI
+- Google Gemini
+- Grok (xAI)
+- Claude (Anthropic)
+- Azure OpenAI
+- Inny serwer zgodny z OpenAI (API Chat Completions lub Responses)
+
+Wybrany model musi obsługiwać obrazy. Azure OpenAI wymaga adresu zasobu
+i nazwy wdrożenia. Dla innego zgodnego serwera podaj adres API, model i format
+API; klucz można zostawić pusty, jeśli serwer go nie wymaga. `Ctrl + D`
+opisuje bieżącą scenę. Automatyczne opisy podczas odtwarzania wymagają
+osobnego włączenia. Pobieranie MP4 z audiodeskrypcją tworzy także pliki SRT
+i TXT. Przed taką operacją program pokazuje szacowaną liczbę zapytań; usługa
+AI może naliczyć opłaty. Wybrany dostawca otrzymuje klatki obrazu potrzebne
+do przygotowania opisu.
 
 Ustawienia, logi i inne dane programu są przechowywane w
 `%LOCALAPPDATA%\atube`. W `F4 → Google` można zaimportować tekstowy plik

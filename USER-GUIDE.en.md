@@ -3,6 +3,19 @@
 [Download and checksum](README.md#pobieranie) ·
 [Polski przewodnik](PRZEWODNIK.md)
 
+## Who ATube is for
+
+ATube is a Windows app designed primarily for blind people. Its main feature
+is AI-assisted audio description of YouTube videos: the selected provider
+creates short descriptions of the picture, which a screen reader reads on
+demand or automatically during playback. When downloading a video with audio
+description, ATube can also save the descriptions as SRT and TXT files beside
+the MP4.
+
+ATube also supports searching and playing videos, downloading MP4 or MP3,
+and reading and exporting subtitles. Audio description requires a configured
+AI provider that can process images and may incur charges.
+
 ## Requirements and installation
 
 ATube runs on Windows 10 and 11 and needs an internet connection. VLC is
@@ -65,11 +78,24 @@ export to TXT or DOCX. Files go into `napisy export` under the download folder.
 ## AI audio description and privacy
 
 In `F4 → Audiodeskrypcja` (Audio description), enable text descriptions,
-choose a provider and configure your own API key. `Ctrl + D` describes the
-current scene. Automatic descriptions require a separate setting. Downloading
-an MP4 with audio description also creates SRT and TXT files. ATube shows an
-estimate of API requests before this operation; your provider may charge for
-them. The selected provider receives video frames needed for descriptions.
+choose a provider and enter the configuration it requires. Version 1.4.52
+offers these choices:
+
+- OpenAI
+- Google Gemini
+- Grok (xAI)
+- Claude (Anthropic)
+- Azure OpenAI
+- Other OpenAI-compatible server (Chat Completions or Responses API)
+
+The selected model must accept images. Azure OpenAI needs your endpoint and
+deployment name. For another compatible server, enter its API address, model
+and API format; a key is optional if that server does not require one.
+`Ctrl + D` describes the current scene. Automatic descriptions require a
+separate setting. Downloading an MP4 with audio description also creates SRT
+and TXT files. ATube shows an estimate of API requests before this operation;
+your provider may charge for them. The selected provider receives video frames
+needed for descriptions.
 
 Settings, logs and other app data are stored under `%LOCALAPPDATA%\atube`.
 Under `F4 → Google` you can import a Netscape-format text cookies file. ATube
